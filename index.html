@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of Anandha Krishnan R, Web Developer and MCA student skilled in HTML, CSS, JavaScript, Python and SQL.">
+<title>Anandha Krishnan R | Web Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <a href="#home" class="logo">AK<span>.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+  </nav>
+</header>
+
+<main>
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="container hero-grid">
+    <div class="reveal">
+      <span class="status"><i class="fa-solid fa-circle"></i> Open to internships &amp; junior roles</span>
+      <h1>Hi, I'm <span class="hl">Anandha</span> Krishnan R.</h1>
+      <div class="role" id="typed"><span class="cursor"></span></div>
+      <p class="intro">Recent Computer Science graduate who builds responsive, user-friendly web applications, from clean interfaces to database-driven systems.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-dark"><i class="fa-solid fa-code"></i> View My Work</a>
+        <a href="resume.pdf" download class="btn btn-line"><i class="fa-solid fa-download"></i> Download Resume</a>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="stage">
+        <div class="model3d" id="model3d" aria-label="Interactive 3D laptop model"></div>
+        <span class="stage-label">// drag, hover and explore</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:40px">
+  <div class="container stats">
+    <div class="card stat reveal"><div class="num">BCA</div><div class="lbl">Graduated 2025</div></div>
+    <div class="card stat reveal"><div class="num">MCA</div><div class="lbl">SRM, class of 2027</div></div>
+    <div class="card stat reveal"><div class="num">3 mo</div><div class="lbl">Web Developer Intern</div></div>
+    <div class="card stat reveal"><div class="num">4+</div><div class="lbl">Certifications</div></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="section-head reveal"><div><span class="eyebrow">01 — About</span><h2>Who I am</h2></div><p>Background, goals and what I care about building.</p></div>
+    <div class="about-grid">
+      <div class="card about-main reveal">
+        <h3>Building software that people actually enjoy using.</h3>
+        <p>I'm a Computer Science graduate with a strong foundation in web development and databases. I've built responsive pages, debugged for performance, and worked closely with teammates to deliver on time.</p>
+        <p>I'm currently pursuing my Master of Computer Applications at SRM Institute of Science and Technology. My goal is to grow into a full-stack developer who ships reliable, elegant products.</p>
+        <div style="margin-top:20px"><span class="tag">Front-end</span><span class="tag">UI design</span><span class="tag">Data analytics</span><span class="tag">Databases</span></div>
+      </div>
+      <div class="card about-card reveal">
+        <i class="fa-solid fa-bullseye"></i>
+        <h3>Career goal</h3>
+        <p>Become a full-stack developer building fast, accessible and well-designed web products.</p>
+      </div>
+      <div class="card about-card reveal">
+        <i class="fa-solid fa-chart-column"></i>
+        <h3>Interests</h3>
+        <ul><li>Front-end engineering</li><li>Data visualization</li><li>Database-driven apps</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="container">
+    <div class="section-head reveal"><div><span class="eyebrow">02 — Skills</span><h2>Tools of the trade</h2></div><p>Technologies I use to design, build, test and ship.</p></div>
+    <div class="skills-grid">
+      <div class="card skill-card reveal">
+        <h3><i class="fa-solid fa-layer-group"></i> Front-End</h3>
+        <div class="skill"><div class="skill-top"><span>HTML5</span><span>90%</span></div><div class="bar"><span data-level="90"></span></div></div>
+        <div class="skill"><div class="skill-top"><span>CSS3</span><span>85%</span></div><div class="bar"><span data-level="85"></span></div></div>
+        <div class="skill"><div class="skill-top"><span>JavaScript</span><span>80%</span></div><div class="bar"><span data-level="80"></span></div></div>
+        <div class="skill"><div class="skill-top"><span>React</span><span>Learning</span></div><div class="bar"><span data-level="45"></span></div></div>
+      </div>
+      <div class="card skill-card reveal">
+        <h3><i class="fa-solid fa-database"></i> Back-End &amp; Data</h3>
+        <div class="skill"><div class="skill-top"><span>Python</span><span>75%</span></div><div class="bar"><span data-level="75"></span></div></div>
+        <div class="skill"><div class="skill-top"><span>SQL</span><span>75%</span></div><div class="bar"><span data-level="75"></span></div></div>
+        <div class="skill"><div class="skill-top"><span>Tableau</span><span>65%</span></div><div class="bar"><span data-level="65"></span></div></div>
+      </div>
+      <div class="card skill-card reveal">
+        <h3><i class="fa-solid fa-screwdriver-wrench"></i> Tools &amp; Soft Skills</h3>
+        <div class="skill"><div class="skill-top"><span>Git</span><span>75%</span></div><div class="bar"><span data-level="75"></span></div></div>
+        <div class="skill"><div class="skill-top"><span>VS Code</span><span>90%</span></div><div class="bar"><span data-level="90"></span></div></div>
+        <div class="soft"><span class="tag">Problem solving</span><span class="tag">Teamwork</span><span class="tag">Communication</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container">
+    <div class="section-head reveal"><div><span class="eyebrow">03 — Projects</span><h2>Selected work</h2></div><p>Academic and personal projects. Source code is on GitHub.</p></div>
+    <div class="projects-grid">
+      <article class="card project reveal">
+        <div class="project-top p1"><i class="fa-solid fa-mug-hot"></i></div>
+        <div class="project-body">
+          <h3>Milk Management System</h3>
+          <p>A web-based system for tracking customers, suppliers and daily transactions, with database integration and sales and inventory reports.</p>
+          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Python</span><span class="tag">SQL</span></div>
+          <div class="project-btns">
+            <a href="https://github.com/anandha2003" target="_blank" rel="noopener" class="btn btn-dark btn-sm"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+            <a href="https://github.com/anandha2003" target="_blank" rel="noopener" class="btn btn-line btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="card project reveal">
+        <div class="project-top p2"><i class="fa-solid fa-laptop-code"></i></div>
+        <div class="project-body">
+          <h3>Personal Portfolio Website</h3>
+          <p>A responsive personal portfolio showcasing projects and skills, designed to adapt smoothly across desktop and mobile.</p>
+          <div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">Three.js</span></div>
+          <div class="project-btns">
+            <a href="https://github.com/anandha2003" target="_blank" rel="noopener" class="btn btn-dark btn-sm"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+            <a href="https://github.com/anandha2003" target="_blank" rel="noopener" class="btn btn-line btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="container">
+    <div class="section-head reveal"><div><span class="eyebrow">04 — Education</span><h2>Academic journey</h2></div><p>Degrees and certifications along the way.</p></div>
+    <div class="edu-grid">
+      <div class="card reveal">
+        <div class="timeline">
+          <div class="tl-item">
+            <span class="year">2025 – 2027</span>
+            <h3>Master of Computer Applications (MCA)</h3>
+            <p class="org">SRM Institute of Science and Technology</p>
+          </div>
+          <div class="tl-item">
+            <span class="year">Graduated 2025</span>
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <p class="org">Sri Vidya Mandir Arts &amp; Science College (Autonomous)</p>
+          </div>
+        </div>
+      </div>
+      <div class="cert-list">
+        <div class="card cert reveal"><i class="fa-solid fa-award"></i> Deloitte Data Analytics Virtual Experience Program</div>
+        <div class="card cert reveal"><i class="fa-solid fa-shield-halved"></i> Deloitte Cyber Simulation</div>
+        <div class="card cert reveal"><i class="fa-solid fa-robot"></i> TATA GenAI Powered Data Analytics</div>
+        <div class="card cert reveal"><i class="fa-solid fa-palette"></i> Web Design Certification</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="container">
+    <div class="section-head reveal"><div><span class="eyebrow">05 — Experience</span><h2>Where I've worked</h2></div><p>Internship experience and what I delivered.</p></div>
+    <div class="card exp reveal">
+      <div>
+        <h3>Web Developer Intern</h3>
+        <p class="company">Immaculate Technologies</p>
+        <span class="period">3 months</span>
+      </div>
+      <ul>
+        <li>Developed responsive web pages using HTML, CSS and JavaScript.</li>
+        <li>Assisted in implementing front-end features and user interfaces.</li>
+        <li>Conducted testing and debugging to improve application performance.</li>
+        <li>Collaborated with team members to ensure project quality and timely delivery.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="section-head reveal"><div><span class="eyebrow">06 — Contact</span><h2>Let's work together</h2></div><p>Have a role, project or idea in mind? Send a message.</p></div>
+    <div class="contact-grid">
+      <div class="card contact-info reveal">
+        <h3>Get in touch</h3>
+        <p>Open to internships, junior developer roles and freelance web projects.</p>
+        <a href="mailto:anandhakrishnan992003@gmail.com" class="info-item"><i class="fa-solid fa-envelope"></i> anandhakrishnan992003@gmail.com</a>
+        <a href="tel:+919514336037" class="info-item"><i class="fa-solid fa-phone"></i> +91 95143 36037</a>
+        <a href="https://linkedin.com/in/anandha-krishnan-r-a18546386" target="_blank" rel="noopener" class="info-item"><i class="fa-brands fa-linkedin-in"></i> linkedin.com/in/anandha-krishnan-r</a>
+        <a href="https://github.com/anandha2003" target="_blank" rel="noopener" class="info-item"><i class="fa-brands fa-github"></i> github.com/anandha2003</a>
+        <div class="socials">
+          <a href="https://linkedin.com/in/anandha-krishnan-r-a18546386" target="_blank" rel="noopener" class="social" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/anandha2003" target="_blank" rel="noopener" class="social" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="mailto:anandhakrishnan992003@gmail.com" class="social" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+      <form class="card contact-form reveal" id="contactForm" novalidate>
+        <div class="row2">
+          <div class="field"><label for="name">Name</label><input type="text" id="name" placeholder="Your name" required></div>
+          <div class="field"><label for="email">Email</label><input type="email" id="email" placeholder="you@example.com" required></div>
+        </div>
+        <div class="field"><label for="message">Message</label><textarea id="message" placeholder="Tell me about your project or role..." required></textarea></div>
+        <button type="submit" class="btn btn-dark" style="align-self:flex-start"><i class="fa-solid fa-paper-plane"></i> Send message</button>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <p>&copy; <span id="year"></span> Anandha Krishnan R. All rights reserved.</p>
+    <div class="footer-socials">
+      <a href="https://linkedin.com/in/anandha-krishnan-r-a18546386" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="https://github.com/anandha2003" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="mailto:anandhakrishnan992003@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+    <p>Built with HTML, CSS &amp; JavaScript</p>
+  </div>
+</footer>
+
+<a href="#home" class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
